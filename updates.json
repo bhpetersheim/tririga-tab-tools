@@ -3,9 +3,9 @@
     "tririga-tab-tools@bhp.local": {
       "updates": [
         {
-          "version": "1.60",
-          "update_link": "https://bhpetersheim.github.io/tririga-tab-tools/tririga-tab-tools-1.60.xpi",
-          "update_hash": "sha256:35998476c62445d89963ab9a21b9a46570f7588c9dc83b6926877ce2bec90e45"
+          "version": "1.61",
+          "update_link": "https://bhpetersheim.github.io/tririga-tab-tools/tririga-tab-tools-1.61.xpi",
+          "update_hash": "sha256:0b2e36b0e744ed01eaeb51d05d147dcd7a39e4adb356521b2c04b81eadf745a6"
         }
       ]
     }
